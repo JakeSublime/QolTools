@@ -7,4 +7,11 @@ ModSearcher is a program that takes in a list of mods (or anything, line by line
 
 ModComparator is a shiny new app that takes in 2 mod lists (.txt), and compares them for either matches or differences. Then, outputs to an output text file for easy reading later!
 
-QolTools © 2024 by JakeSublime is licensed under CC BY-NC-SA 4.0 This 
+# License
+
+Copyright (c) 2026 JakeSublime
+
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
+
+Source code is available so people can use or inspect it, and make non-commercial mods.  
+Commercial use of any kind requires a separate written agreement.
